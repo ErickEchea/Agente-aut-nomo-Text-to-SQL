@@ -39,7 +39,7 @@ dev = [
     "testcontainers[postgres]==4.15.0",
     "ruff==0.17.6",
     "mypy==2.4.1",
-    "types-pyyaml==6.0.12.20261113",
+    "types-pyyaml==6.0.12.20261122",
     "pre-commit==4.7.0",
     "httpx2==2.16.2",
 ]
