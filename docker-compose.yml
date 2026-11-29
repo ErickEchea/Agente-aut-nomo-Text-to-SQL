@@ -119,7 +119,7 @@ services:
 
   ollama:
     <<: *locked-down
-    image: ollama/ollama:0.40.16
+    image: ollama/ollama:0.40.17
     restart: unless-stopped
     environment:
       OLLAMA_KEEP_ALIVE: 30m
@@ -139,7 +139,7 @@ services:
 
   ollama-init:
     <<: *locked-down
-    image: ollama/ollama:0.40.16
+    image: ollama/ollama:0.40.17
     restart: "no"
     environment:
       <<: *models
